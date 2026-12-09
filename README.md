@@ -1,6 +1,6 @@
 # Hola, soy Gonzalo👋
 
-Estoy en tercer año de Ingeniería en Informática en la Universidad Nacional de La Matanza y busco una pasantía en desarrollo de software.
+Estoy en tercer año de Ingeniería en Informática en la Universidad Nacional de La Matanza y busco una pasantía o puesto trainee en desarrollo de software.
 
 ## Tecnologías
 
